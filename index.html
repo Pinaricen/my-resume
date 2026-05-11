@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinar Icen - Resume</title>
+    <style>
+        /* Pastel Color Palette */
+        :root {
+            --bg-color: #fdf6f0; 
+            --header-bg: #f2e1e1; 
+            --accent: #d4a373; 
+            --text-main: #4a5568;
+            --text-bold: #2d3748;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .resume-container {
+            background: var(--white);
+            width: 100%;
+            max-width: 800px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        /* 1. Header & Contact */
+        header {
+            background-color: var(--header-bg);
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            color: var(--text-bold);
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 0.95rem;
+        }
+
+        .main-content {
+            padding: 40px 50px;
+        }
+
+        /* 2. Section Styles */
+        h2 { 
+            font-size: 1.2rem; 
+            color: var(--text-bold); 
+            margin-bottom: 15px; 
+            margin-top: 25px;
+            border-left: 4px solid var(--accent); 
+            padding-left: 15px;
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+        }
+
+        p { margin-bottom: 15px; line-height: 1.6; }
+        
+        .item-title { font-weight: bold; color: var(--text-bold); font-size: 1.1rem; }
+        .item-subtitle { color: var(--accent); font-weight: 600; }
+
+        ul { list-style: none; margin-bottom: 20px; }
+        li { margin-bottom: 10px; position: relative; padding-left: 25px; }
+        li::before { content: "✿"; color: var(--accent); position: absolute; left: 0; }
+
+        /* Skills Layout */
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .skills-container { grid-template-columns: 1fr; }
+            .main-content { padding: 30px 20px; }
+            header h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <header>
+            <h1>Pınar İçen</h1>
+            <div class="contact-info">
+                <span>📍 Karabük, Türkiye</span>
+                <span>📞 +90 536 487 93 13</span>
+                <span>📧 pinaricen7@gmail.com</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <section>
+                <h2>About Me</h2>
+                <p>I am a student interested in software development, open to learning, and constantly aiming to improve myself. I focus on web technologies, specifically gaining experience in frontend and backend development. I am a team player with strong problem-solving skills and a responsible attitude. I also serve as the President of the Bilimtey Science Club.</p>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <div class="item-title">Karabük University</div>
+                <div class="item-subtitle">Computer Engineering, 2nd Year</div>
+                <p>Status: Ongoing</p>
+            </section>
+
+            <section>
+                <h2>Experience & Projects</h2>
+                <ul>
+                    <li>Developed responsive web interfaces using HTML and CSS.</li>
+                    <li>Created basic dynamic web applications with PHP.</li>
+                    <li>Collaborated in school projects to develop user-oriented designs.</li>
+                    <li>Managing events and leadership as the President of Bilimtey Science Club.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Skills</h2>
+                <div class="skills-container">
+                    <div>
+                        <p style="font-weight: bold;">Technical Skills</p>
+                        <ul>
+                            <li>HTML5 & CSS3</li>
+                            <li>PHP</li>
+                            <li>JavaScript</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p style="font-weight: bold;">Soft Skills</p>
+                        <ul>
+                            <li>Teamwork & Leadership</li>
+                            <li>Problem Solving</li>
+                            <li>Time Management</li>
+                            <li>Effective Communication</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html>
